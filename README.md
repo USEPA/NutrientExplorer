@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Description:
 An analytical framework (downloadable R Shiny application) to visualize and investigate drivers of surface water quality. To use this application, you need to download the zip file and open the Nutrient_Explorer.Rproj file within RStudio to run and utilize the graphical user interface locally on your computer (more details on openining and running the application below). 
 
